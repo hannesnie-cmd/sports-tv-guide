@@ -1,7 +1,7 @@
 # Sports TV guide
 
-Seven days of public TV listings for about 72 sports channels (UK: Virgin Media, Sky Sports F1;
-Germany: MagentaTV, DAZN; Netherlands: Ziggo, Delta), grabbed once a day with
+Seven days of public TV listings for about 86 sports channels (UK: Virgin Media, Sky Sports F1;
+Germany: MagentaTV, DAZN; Netherlands: Ziggo, Delta; a few from France, Spain and the US), grabbed once a day with
 [iptv-org/epg](https://github.com/iptv-org/epg) and compacted into one JSON file:
 
     https://raw.githubusercontent.com/hannesnie-cmd/sports-tv-guide/epg/guide.json
