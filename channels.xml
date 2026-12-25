@@ -66,4 +66,24 @@
   <channel site="webtv.delta.nl" site_id="3038" lang="nl" xmltv_id="ESPN3.nl@HD">ESPN 3</channel>
   <channel site="webtv.delta.nl" site_id="3039" lang="nl" xmltv_id="">ESPN 4</channel>
   <channel site="epgshare01.online" site_id="IE1#Sky.Sports.F1.HD.ie" lang="en" xmltv_id="">Sky Sports F1 HD</channel>
+  <channel site="virgintvgo.virginmedia.com" site_id="1770" lang="en" xmltv_id="SkySportsGolf.uk@HD">Sky Sports Golf HD</channel>
+  <channel site="virgintvgo.virginmedia.com" site_id="2327" lang="en" xmltv_id="">Sky Sports Tennis HD</channel>
+  <channel site="web.magentatv.de" site_id="389" lang="de" xmltv_id="Eurosport1.fr@France">Eurosport 1</channel>
+  <channel site="web.magentatv.de" site_id="18" lang="de" xmltv_id="Eurosport2.fr@France">Eurosport 2</channel>
+  <channel site="web.magentatv.de" site_id="5558" lang="de" xmltv_id="">Sky Sport Golf</channel>
+  <channel site="web.magentatv.de" site_id="198" lang="de" xmltv_id="SkySport2.de@SD">Sky Sport Tennis</channel>
+  <channel site="virgintvgo.virginmedia.com" site_id="2007" lang="en" xmltv_id="">BBC TWO HD</channel>
+  <channel site="virgintvgo.virginmedia.com" site_id="1802" lang="en" xmltv_id="">Sky Sports News HD</channel>
+  <channel site="web.magentatv.de" site_id="194" lang="de" xmltv_id="">SPORTDIGITAL FUSSBALL</channel>
+  <channel site="chaines-tv.orange.fr" site_id="4" lang="fr" xmltv_id="">France 2</channel>
+  <channel site="chaines-tv.orange.fr" site_id="80" lang="fr" xmltv_id="">France 3</channel>
+  <channel site="chaines-tv.orange.fr" site_id="1401" lang="fr" xmltv_id="">LEquipe</channel>
+  <channel site="movistarplus.es" site_id="TDEP" lang="es" xmltv_id="">Teledeporte</channel>
+  <channel site="tvtv.us" site_id="10179" lang="en" xmltv_id="">ESPN</channel>
+  <channel site="tvtv.us" site_id="45507" lang="en" xmltv_id="">ESPN2</channel>
+  <channel site="tvtv.us" site_id="45654" lang="en" xmltv_id="">ESPNU</channel>
+  <channel site="tvtv.us" site_id="82547" lang="en" xmltv_id="">FS1</channel>
+  <channel site="tvtv.us" site_id="102790" lang="en" xmltv_id="">NFL Network</channel>
+  <channel site="tvtv.us" site_id="61854" lang="en" xmltv_id="">Golf Channel</channel>
+  <channel site="tvtv.us" site_id="33395" lang="en" xmltv_id="">Tennis Channel</channel>
 </channels>
